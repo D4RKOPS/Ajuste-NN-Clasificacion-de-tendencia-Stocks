@@ -1,0 +1,1 @@
+# Ajuste-NN-Clasificacion-de-tendencia-Stocks
